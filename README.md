@@ -1,8 +1,6 @@
-# The Mindfulness Paradox: Do secular mindfulness programs bring spiritual and non-spiritual individuals closer?
-
 This repository contains the anonymized dataset associated with the manuscript:
 
-**The Mindfulness Paradox: Do secular mindfulness programs bring spiritual and non-spiritual individuals closer?**
+**Baseline Worldview Orientation as a Moderator of Change Mechanisms in Mindfulness-Based Stress Reduction (MBSR)**
 
 Prieto-Botella, D., Rodríguez-Moreno, S., Ramírez-Riveros, E. S., Martín-Azañedo, C., Horrillo-Álvarez, B., & Roca, P.
 
@@ -136,17 +134,9 @@ The shared dataset:
 
 This dataset is shared exclusively for:
 
-* Academic research
 * Scientific transparency
-* Educational purposes
 
 Users must cite the associated manuscript when using these data.
-
----
-
-# Suggested Citation
-
-Prieto-Botella, D., Rodríguez-Moreno, S., Ramírez-Riveros, E. S., Martín-Azañedo, C., Horrillo-Álvarez, B., & Roca, P. *The Mindfulness Paradox: Do secular mindfulness programs bring spiritual and non-spiritual individuals closer?* Dataset and materials repository.
 
 ---
 
