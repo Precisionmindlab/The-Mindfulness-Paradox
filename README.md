@@ -50,7 +50,6 @@ The dataset includes:
 * Educational level
 * Employment status
 * Meditation experience
-* Religious/spiritual orientation
 
 ## Psychological measures
 
@@ -71,9 +70,6 @@ The repository also includes:
 
 * Pre-intervention scores (`_PRE`)
 * Post-intervention scores (`_POST`)
-* Delta change scores (`delta_`)
-* Residualized change scores (`res_`)
-* Composite residualized variables (`mind_res`, `scs_res`)
 
 ---
 
@@ -101,9 +97,6 @@ Analyses reported in the manuscript included:
 * Fisher’s exact tests
 * Linear mixed-effects models
 * Structural equation modeling (SEM)
-* Residualized change score analyses
-
-All analyses were conducted using **R**.
 
 ---
 
